@@ -1,0 +1,21 @@
+{
+  "name": "book-manage",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "setup-project": "cd backend && npm i && cd ../client && npm i",
+    "server": "cd backend && node server.js",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently --kill-others-on-fail \"npm run server\" \"npm run client\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "concurrently": "^9.1.2",
+    "nodemon": "^3.1.9",
+    "styled-components": "^6.1.16"
+  }
+}
